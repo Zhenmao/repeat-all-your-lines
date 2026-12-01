@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Repeat All Your Lines</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <article>
+        <hgroup>
+          <h1>Repeat All Your Lines</h1>
+          <p
+            >How to facilitate series comparisons in a small multiple line
+            chart</p
+          >
+        </hgroup>
+
+        <p
+          >When plotting a multi-series line chart, one can easily end up with a
+          spaghetti plot where all tangled overlapping lines make the chart
+          difficult to read. A small multiple line chart is a good alternative
+          in this case. It places each series in its own panel as a
+          single-series line chart.
+        </p>
+
+        <p
+          >However, one downside of these small individual line charts is that
+          they are not great for making comparisons across different series.
+          Lisa Charlotte Muth in her Datawrapper blog entry
+          <a
+            href="https://www.datawrapper.de/blog/what-to-consider-when-creating-small-multiple-line-charts"
+            target="_blank"
+            >What to consider when creating small multiple line charts</a
+          >
+          provided a solution of repeating all your lines in all panels as the
+          "background" to enable at least a bit of comparison.
+        </p>
+
+        <p
+          >Below is a remake of a small multiple line chart from a Gallup
+          article
+          <a
+            href="https://news.gallup.com/poll/716606/economic-optimism-plunges-great-recession-levels.aspx"
+            target="_blank"
+            >G7 Economic Optimism Plunges to Great Recession Levels</a
+          >
+          and a modified version with all lines repeated.</p
+        >
+
+        <div class="comparison">
+          <figure>
+            <div class="header">
+              <h2>Economic Optimism Trending Downward in All G7 Countries</h2>
+              <div>
+                <i
+                  >Right now, do you think that economic conditions in the city
+                  or area where you live, as a whole, are getting better or
+                  getting worse?</i
+                >
+                <br />
+                <b>% Getting better</b>
+              </div>
+            </div>
+            <div id="original"></div>
+          </figure>
+
+          <figure>
+            <div class="header">
+              <h2>Economic Optimism Trending Downward in All G7 Countries</h2>
+              <div>
+                <i
+                  >Right now, do you think that economic conditions in the city
+                  or area where you live, as a whole, are getting better or
+                  getting worse?</i
+                >
+                <br />
+                <b>% Getting better</b>
+              </div>
+            </div>
+            <div id="withRepeats"></div>
+          </figure>
+        </div>
+      </article>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
